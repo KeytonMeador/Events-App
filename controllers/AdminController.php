@@ -12,7 +12,7 @@ class AdminController
      * ensureLoggedIn() - Private method that checks if user is authenticated
      * Redirects to login page if user is not logged in
      */
-    private function ensureLoggedIn()
+    private function ensureLoggedIn() 
     {
         if (empty($_SESSION['admin_logged_in'])) {
             $base = $_SERVER['APP_BASE'] ?? '';
